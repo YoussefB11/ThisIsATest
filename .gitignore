@@ -1,0 +1,21 @@
+# Output folders
+task1_visualizations/
+task2_results/
+task3_results/
+task4_results/
+task5_results/
+
+# Model files (too large)
+*.h5
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
